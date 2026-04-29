@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio | Unaisah Shafiyya</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar-container">
+    <nav class="navbar">
+      <div class="logo">
+  bynashafii.
+  <span class="logo-sub">portfolio '26</span>
+</div>
+<ul class="nav-links">
+  <li><a href="#about" class="nav-item">Tentang</a></li>
+  <li><a href="#projects" class="nav-item">Proyek</a></li>
+  <li><a href="#contact" class="nav-item">Kontak</a></li>
+</ul>
+      <div class="nav-actions">
+        <button id="toggleTheme" class="theme-btn">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="profile-container">
+      <img src="images/20260416_093315.jpg" alt="Profile" class="profile-img">
+    </div>
+    <h2 class="hero-title">Halo! Saya <span>Unaisah Shafiyya Apriyanti</span></h2>
+    <p class="hero-subtitle"><span id="typing-text"></span><span class="cursor">|</span></p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn">Lihat Proyek</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="about-container">
+      <div class="about-content reveal">
+        <h2 class="section-title">Tentang <span>Saya</span></h2>
+        <p class="about-text">
+         Saya adalah seorang <strong>Illustrator & Graphic Designer</strong> yang berdedikasi untuk menciptakan karya visual yang tidak hanya menarik secara estetika, tetapi juga bermakna. Dengan memadukan kreativitas dan detail, saya membantu mengubah konsep ide menjadi ilustrasi dan desain modern yang berkarakter.
+        </p>
+      </div>
+      
+      <div class="about-skills reveal">
+        <h3>Keahlian Utama</h3>
+        <div class="skill-tags">
+          <span class="skill-badge lime">Digital Illustration</span>
+          <span class="skill-badge pink">Adobe Photoshop</span>
+          <span class="skill-badge blue">Adobe Illustrator</span>
+          <br>
+          <span class="skill-badge lime">Visual Storytelling</span>
+          <span class="skill-badge pink">Editorial Design</span>
+          <span class="skill-badge blue">Layout & Typography</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Gallery Section -->
+<section id="projects">
+    <div class="projects-header reveal">
+        <h2 class="section-title">Karya <span>Terbaru</span></h2>
+        <p>Eksplorasi desain visual dan ilustrasi digital</p>
+    </div>
+
+    <div class="filter-container reveal">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="ilustrasi">Ilustrasi</button>
+        <button class="filter-btn" data-filter="desain">Desain</button>
+    </div>
+
+    <div class="project-gallery">
+        
+        <div class="project-item" data-category="ilustrasi">
+            <img src="images/Digital Painting.png" alt="Ilustrasi">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Ilustrasi Hewan</h3>
+                    <p>Ilustrasi • Photoshop</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="desain">
+            <img src="images/Text.png" alt="Desain">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>MARK : 1999, Toronto</h3>
+                    <p>Desain • Photoshop</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="desain" data-slides="images/brosur (1)-1.png, images/brosur (1)-2.png">
+            <img src="images/brosur (1)-1.png" alt="Desain">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Desain Brosur</h3>
+                    <p>Desain • Illustrator</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="ilustrasi">
+            <img src="images/cihuyy.png" alt="Ilustrasi">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Ilustrasi Potrait 1</h3>
+                    <p>Ilustrasi • Krita</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="ilustrasi">
+            <img src="images/poster literasi (1)-1.png" alt="Ilustrasi">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Poster Literasi</h3>
+                    <p>Ilustrasi • Illustrator</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="ilustrasi">
+            <img src="images/2.png" alt="Ilustrasi">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Ilustrasi Potrait 2</h3>
+                    <p>Ilustrasi • Krita</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="ilustrasi">
+            <img src="images/3.jpg" alt="Ilustrasi">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Ilustrasi Potrait 3</h3>
+                    <p>Ilustrasi • Krita</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="desain">
+            <img src="images/Menu Makanan.png" alt="Desain">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Menu Makanan</h3>
+                    <p>Desain • Photoshop</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-item" data-category="ilustrasi">
+            <img src="images/4.png" alt="Ilustrasi">
+            <div class="project-overlay">
+                <div class="project-info">
+                    <h3>Ilustrasi Potrait 4</h3>
+                    <p>Ilustrasi • Krita</p>
+                </div>
+            </div>
+        </div>
+
+    </div> </section> <div id="imageModal" class="modal">
+    <span class="close-modal">&times;</span>
+    <button id="prevBtn" class="nav-arrow">&#10094;</button> 
+    <img class="modal-content" id="fullImage">
+    <button id="nextBtn" class="nav-arrow">&#10095;</button> 
+    <div id="caption"></div>
+</div>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="contact-wrapper reveal">
+      <div class="contact-info">
+        <h2 class="section-title">Mari <span>Berkarya!</span></h2>
+        <p>Punya ide menarik atau sekadar ingin menyapa? Silakan hubungi saya melalui form ini atau media sosial.</p>
+        
+        <div class="contact-methods">
+          <div class="method-item">
+            <span class="icon">📧</span>
+            <p>unaisahshafiyya793@gmail.com</p>
+          </div>
+          <div class="social-links">
+            <a href="https://whatsapp.com/+6289612632735" target="_blank" class="social-btn">WhatsApp</a>
+            <a href="https://instagram.com/seeunieday" target="_blank" class="social-btn">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <div class="input-group">
+          <input type="text" placeholder="Nama Anda" required>
+        </div>
+        <div class="input-group">
+          <input type="email" placeholder="Email Anda" required>
+        </div>
+        <div class="input-group">
+          <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn submit-btn">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Modal Box untuk Zoom Gambar -->
+  <div id="imageModal" class="modal">
+      <span class="close-modal">&times;</span>
+      <button id="prevBtn" class="nav-arrow">&#10094;</button> 
+      <img class="modal-content" id="fullImage">
+      <button id="nextBtn" class="nav-arrow">&#10095;</button> 
+      <div id="caption"></div>
+  </div>
+
+  <footer>
+    <p>© 2026 Unaisah Shafiyya Apriyanti</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const body = document.body;
+        const toggleBtn = document.getElementById('toggleTheme');
+
+        // 1. Tema Management
+        function applyTheme() {
+            const currentTheme = localStorage.getItem('theme');
+            if (currentTheme === 'dark') {
+                body.classList.add('dark');
+                if(toggleBtn) toggleBtn.textContent = '☀️';
+            }
+        }
+        applyTheme();
+
+        if(toggleBtn) {
+            toggleBtn.addEventListener('click', () => {
+                body.classList.toggle('dark');
+                const theme = body.classList.contains('dark') ? 'dark' : 'light';
+                localStorage.setItem('theme', theme);
+                toggleBtn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            });
+        }
+
+        // 2. Animasi Bunga di Hero
+        tebarBunga();
+
+        // 3. Intersection Observer (Reveal on Scroll)
+        const observerOptions = { threshold: 0.15 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+        // 4. Logika Modal Gallery
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("fullImage");
+        const captionText = document.getElementById("caption");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+        const closeModal = document.querySelector(".close-modal");
+
+        let currentSlides = [];
+        let currentIndex = 0;
+
+        const updateModalImage = () => {
+            modalImg.style.opacity = "0";
+            setTimeout(() => {
+                modalImg.src = currentSlides[currentIndex];
+                modalImg.style.opacity = "1";
+            }, 150);
+            const hasSlides = currentSlides.length > 1;
+            if(prevBtn) prevBtn.style.display = hasSlides ? "block" : "none";
+            if(nextBtn) nextBtn.style.display = hasSlides ? "block" : "none";
+        };
+
+        document.addEventListener('click', (e) => {
+            const item = e.target.closest('.project-item');
+            if (item) {
+                const slidesData = item.getAttribute('data-slides');
+                const mainImg = item.querySelector('img').src;
+                currentSlides = slidesData ? slidesData.split(',').map(s => s.trim()) : [mainImg];
+                currentIndex = 0;
+                captionText.innerText = item.querySelector('h3').innerText;
+                updateModalImage();
+                modal.style.display = "flex";
+            }
+        });
+
+        if(nextBtn) nextBtn.onclick = (e) => { e.stopPropagation(); currentIndex = (currentIndex + 1) % currentSlides.length; updateModalImage(); };
+        if(prevBtn) prevBtn.onclick = (e) => { e.stopPropagation(); currentIndex = (currentIndex - 1 + currentSlides.length) % currentSlides.length; updateModalImage(); };
+        if(closeModal) closeModal.onclick = () => modal.style.display = "none";
+        window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
+
+        // 5. Trigger Fade In Halaman
+        setTimeout(() => body.classList.add('loaded'), 100);
+    });
+
+    function tebarBunga() {
+        const hero = document.querySelector('.hero');
+        if (!hero) return;
+        const colors = ['#e91e81', '#f06292', '#cddc39', '#b3e5fc'];
+        for (let i = 0; i < 15; i++) {
+            const bunga = document.createElement('div');
+            bunga.className = 'flower';
+            bunga.innerText = '✿';
+            const randomX = Math.random() > 0.5 ? (Math.random() * 25) : (75 + Math.random() * 20);
+            const randomY = Math.random() * 85;
+            bunga.style.position = 'absolute';
+            bunga.style.left = randomX + '%';
+            bunga.style.top = randomY + '%';
+            bunga.style.color = colors[Math.floor(Math.random() * colors.length)];
+            bunga.style.fontSize = (Math.random() * 1 + 0.5) + 'rem';
+            hero.appendChild(bunga);
+        }
+    }
+  </script>
+</body>
+</html>
